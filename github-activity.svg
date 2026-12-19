@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="225" viewBox="0 0 960 225" role="img" aria-labelledby="t d">
+<title id="t">GitHub contribution snapshot</title><desc id="d">23 contributions over the 12 months ending 20 December 2026, across seven active days. The live GitHub contribution history is shown below the profile README.</desc>
+<defs><pattern id="cells" width="13" height="13" patternUnits="userSpaceOnUse" x="50" y="87"><rect width="10" height="10" rx="2" fill="#241a21"/></pattern></defs>
+<rect width="960" height="225" rx="16" fill="#101014"/><rect x=".5" y=".5" width="959" height="224" rx="15.5" stroke="#602033" fill="none"/>
+<g font-family="Arial,sans-serif"><text x="26" y="32" font-size="19" font-weight="700" fill="#f8fafc">GitHub activity</text><text x="26" y="52" font-size="12" fill="#a1a1aa">12-month contribution snapshot • 20 Dec 2026</text>
+<g fill="#9ca3af" font-size="10"><text x="50" y="79">Dec</text><text x="76" y="79">Jan</text><text x="128" y="79">Feb</text><text x="180" y="79">Mar</text><text x="245" y="79">Apr</text><text x="297" y="79">May</text><text x="362" y="79">Jun</text><text x="414" y="79">Jul</text><text x="466" y="79">Aug</text><text x="531" y="79">Sep</text><text x="583" y="79">Oct</text><text x="635" y="79">Nov</text><text x="687" y="79">Dec</text><text x="17" y="110">Mon</text><text x="18" y="136">Wed</text><text x="25" y="162">Fri</text></g>
+<rect x="50" y="87" width="676" height="91" fill="url(#cells)"/><rect x="726" y="87" width="10" height="10" rx="2" fill="#241a21"/>
+<rect x="414" y="87" width="10" height="10" rx="2" fill="#f95b78" ><title>Jul 5: 5 contributions</title></rect>
+<rect x="531" y="126" width="10" height="10" rx="2" fill="#622036" ><title>Sep 9: 1 contribution</title></rect>
+<rect x="557" y="152" width="10" height="10" rx="2" fill="#f95b78" ><title>Sep 25: 5 contributions</title></rect>
+<rect x="635" y="165" width="10" height="10" rx="2" fill="#c63859" ><title>Nov 7: 3 contributions</title></rect>
+<rect x="713" y="139" width="10" height="10" rx="2" fill="#9e294b" ><title>Dec 17: 2 contributions</title></rect>
+<rect x="713" y="165" width="10" height="10" rx="2" fill="#f95b78" ><title>Dec 19: 4 contributions</title></rect>
+<rect x="726" y="87" width="10" height="10" rx="2" fill="#c63859" ><title>Dec 20: 3 contributions</title></rect>
+<path d="M758 67V192" stroke="#602033"/><text x="782" y="105" fill="#fb7185" font-size="34" font-weight="800">23</text><text x="782" y="126" fill="#d4d4d8" font-size="13">contributions</text><text x="782" y="158" font-size="21" fill="#f8fafc" font-weight="700">7</text><text x="782" y="177" fill="#a1a1aa" font-size="12">active days</text>
+<text fill="#a1a1aa" x="50" y="204" font-size="10">Less</text><rect x="82" y="195" width="10" height="10" rx="2" fill="#241a21"/><rect x="96" y="195" width="10" height="10" rx="2" fill="#622036"/><rect x="110" y="195" width="10" height="10" rx="2" fill="#9e294b"/><rect x="124" y="195" width="10" height="10" rx="2" fill="#c63859"/><rect x="138" y="195" width="10" height="10" rx="2" fill="#f95b78"/><text x="158" y="204" fill="#a1a1aa" font-size="10">More</text><text x="736" y="204" text-anchor="end" font-size="10" fill="#a1a1aa">Source: GitHub profile contributions</text></g></svg>
