@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://abdul-06-05.github.io/Portfolio/"><img src="https://img.shields.io/badge/Live%20Portfolio-BE123C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live portfolio" /></a>
-  <a href="https://www.linkedin.com/in/abdul-web-dev"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:abdulrahuman06062004@gmail.com"><img src="https://img.shields.io/badge/Email-BE123C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Abdul" /></a>
+  <a href="https://abdul-06-05.github.io/Portfolio/"><img src="./portfolio.svg" width="115" alt="Live portfolio" /></a>
+  <a href="https://www.linkedin.com/in/abdul-web-dev"><img src="./linkedin.svg" width="115" alt="LinkedIn" /></a>
+  <a href="mailto:abdulrahuman06062004@gmail.com"><img src="./email.svg" width="115" alt="Email Abdul" /></a>
 </p>
 
 I build full-stack applications with **Django, React.js and Oracle SQL**, focusing on backend architecture, REST APIs, authentication and database integration. I'm currently deepening my Django REST Framework and deployment skills through a Python Full Stack Development internship at Q Spider, Chennai.
